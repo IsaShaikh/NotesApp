@@ -1,0 +1,1 @@
+Try-with-resources is a Java statement that automatically closes resources (like files, streams, or sockets) after the try block ends, without needing a finally block.
